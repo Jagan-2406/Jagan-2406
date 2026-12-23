@@ -637,11 +637,7 @@ flowchart TD
 
 <img src="https://streak-stats.demolab.com?user=Jagan-2406&theme=transparent&hide_border=true&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=94A3B8&currStreakNum=38BDF8&sideNums=818CF8&dates=94A3B8" width="65%" alt="GitHub contribution streak" />
 
-<br><br>
-
-#### Contribution activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jagan-2406&bg_color=00000000&color=94A3B8&line=38BDF8&point=818CF8&area=true&area_color=38BDF8&hide_border=true&hide_title=true" width="100%" alt="Contribution activity graph" />
+<br>
 
 </div>
 
